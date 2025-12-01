@@ -1,0 +1,329 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+   
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0;
+    animation: fadeIn 1s ease-in forwards;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.navbar{
+    position: absolute;
+    position: fixed;
+    width: 100%;
+     z-index: 1; 
+    
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.frontend::after{
+    color: blueviolet;
+    animation: change 3s infinite;
+    content: 'Front-End Developer';
+}
+@keyframes change{
+    0%{
+       
+        content: 'Back-End Developer';
+    }
+
+    50%{
+        
+        content: 'Front-End Developer';
+    }
+
+    100%{
+       
+        content: 'Back-End Developer';
+    }
+}
+footer{
+    padding: 1em;
+    text-align: center;
+}
+
+.home-container{
+     scroll-margin-top: 150px;
+
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    grid-template-rows: auto;
+    min-height: 90vh;
+   margin-top: 4em;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    color: blueviolet;
+    font-weight: bolder;
+    font-size: 2em;
+}
+.textleft{
+    display: flex;
+   
+    flex-direction: column;
+    padding: 1em;
+}
+.image-container{
+    align-items: self-start;
+}
+.textleft img{
+width: 50px;
+}
+
+.skill{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: auto;
+    padding: 1em;
+ 
+    gap: 1em;
+}
+.skill img{
+  
+    width: 35%;
+}
+.project{
+    color: azure;
+    background-color: rgb(29, 1, 54);
+    border-radius: 10px;
+}
+.skill-container{
+  
+    scroll-margin-top: 60px;
+     min-height: 90vh;
+     display:grid;
+     grid-template-columns: repeat(2,1fr);
+     padding: 1em;
+     gap: 1em;
+  
+     
+}
+ .navbutton{
+    background-color: #ccc;
+  }
+.skill-text{
+    background-color: aquamarine;
+}
+.skill-image{
+    background-color: rgb(2, 73, 49);
+}
+@media (max-width:576px) {
+  .home-container{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: 1fr 1fr;
+   
+    
+  }
+  .navbutton{
+    background-color: #ccc;
+  }
+  .imageright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  img{
+    width: 250px;
+  }
+  .textleft{
+    justify-content: center;
+    align-items: center;
+  }
+ 
+  
+
+}
+@media (max-width:750px){
+   .skill-container{
+
+ display: grid;
+ grid-template-columns: repeat(1,1fr);
+ grid-template-rows: 1fr;
+   }
+   .skill{
+   
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: 1fr;
+    justify-items: center;
+    
+    
+   }
+   .navbutton{
+    background-color: #ccc;
+  }
+   .project{
+    display: flex;
+    justify-content: center;
+   }
+ .about-container{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-row: 1fr;
+ }
+ 
+ 
+     
+
+}
+.card{
+    padding: 1em;
+}
+
+
+
+.contact{
+   
+    padding: 1em;
+}
+form {
+   
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 10px;
+  z-index: 5;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+input[type=email], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+.contact button{
+   border: none;
+   color: white;
+    font-size: 1em;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 10em;
+    height: 3em;
+    background-color: rgb(39, 179, 4);
+ 
+}
+.contact{
+   
+    padding: 1em;
+}
+.project img{
+    width: 100%;
+    height: 60vh;
+}
+.project{
+  
+    gap: 7em;
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    align-items: center;
+    
+}
+.project img{
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.carousel-item{
+   justify-self: center;
+   align-content: center;
+  
+}
+
+
+.about-container{
+    padding: 1em;
+    background-color: rgb(2, 73, 49);
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1em;
+}
+
+@media (max-width:500px) {
+    .about-container{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .abouttext{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .about-image{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+}
+.image-container img:hover{
+    
+    transform: scale(1.5);
+    transition: 1s;
+   
+}
+.imageright img:hover{
+     transform: scale(1.1);
+    transition: 1s;
+}
+.navbar-nav  a:hover{
+    background-color: rgb(4, 191, 248);
+   text-align: center;
+   border-radius: 10px;
+}
+p:hover{
+     transform: scale(1.1);
+    transition: 1s;
+}
+.about-image img:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.card img:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
